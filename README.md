@@ -1,6 +1,6 @@
 # C.O.B.E. Research
 
-**Connection. Operation. Building. Expansion.**
+**Connecting. Operating. Building. Expanding.**
 
 *Unify what matters. Connect what's possible. Empower what's next.*
 
@@ -21,10 +21,10 @@ We believe technology should strengthen people's ability to understand, learn, c
 
 ## Four connected commitments
 
-- **Connection:** Bring people, knowledge, resources and opportunities together.
-- **Operation:** Enable purposeful coordination, accountability and informed decisions.
+- **Connecting:** Bring people, knowledge, resources and opportunities together.
+- **Operating:** Enable purposeful coordination, accountability and informed decisions.
 - **Building:** Turn ideas and knowledge into useful, reliable technology.
-- **Expansion:** Support learning, responsible growth and shared human advancement.
+- **Expanding:** Support learning, responsible growth and shared human advancement.
 
 This repository is a curated research and technology portfolio, not the implementation or distribution repository for our products. Research results distinguish developer-recorded observations from independent evaluation and from real-world outcomes. Proposed activities, products and research are not represented as fully implemented or commercially available. The original TIOS research material remains available at its existing paths.
 
