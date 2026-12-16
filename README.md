@@ -1,33 +1,31 @@
-# TIOS — Public Research
+# C.O.B.E. Research
 
-**Trust Intelligence Operating System**
+**Connection. Operation. Building. Expansion.**
 
-Regenerative intelligence for people, organizations and society.
+*Unify what matters. Connect what's possible. Empower what's next.*
 
-TIOS is being developed as one integrated, human-centered, governed intelligence operating system. Its purpose is to help people and organizations understand their circumstances, validate information, make informed choices, act within authorized boundaries, assess what happened and improve over time.
+C.O.B.E. is an emerging multidisciplinary technology organization dedicated to human advancement, responsible innovation and technological excellence. We are a three-person core team working across intelligence, engineering and creative technology. We are developing our products and research while establishing the organization; we have not yet formally incorporated.
 
-The idea grew out of founder Donnie Esters's more than 20 years of military, logistics and organizational experience. Decisions made on unvalidated assumptions can have lasting consequences. Technology should help people become more capable, not take away their ability to think or decide.
+We believe technology should strengthen people's ability to understand, learn, create, collaborate and make informed decisions. We pursue capability, accessibility, reliability, security and human experience together, and evaluate our work against evidence rather than claims of superiority.
 
-## What we are building toward
+## Explore our work
 
-- **People:** learning, personal development, informed decisions and independence.
-- **Organizations:** understanding operations, identifying opportunities, validating assumptions and improving outcomes.
-- **Communities:** access to knowledge, educational opportunity and sustainable development.
+| Area | Explore |
+| --- | --- |
+| Technology portfolio | [Our technologies and their development context](portfolio/TECHNOLOGIES.md) |
+| TIOS — Trust Intelligence Operating System | [Research overview](research/TIOS-OVERVIEW.md) and [selected research progression](evidence/RESEARCH-PORTFOLIO.md) |
+| Selected engineering evidence | [December 2026 development update](evidence/DEVELOPMENT-UPDATE.md) and [December 10 TIOS evidence](evidence/2026-12-10.md) |
+| Proposed independent research | [Human development and organizational intelligence proposal](research/PROPOSAL.md) |
+| Public learning resource | [Decision and learning worksheet](resources/DECISION-AND-LEARNING.md) |
+| Publication boundaries | [Publication and rights](PUBLICATION.md) |
 
-TIOS is intended to serve different industries and contexts through a common intelligence foundation. Its purpose is broader than question-answering or task automation. Privacy, accessibility, human authority and accountability are fundamental design requirements.
+## Four connected commitments
 
-## Current state
+- **Connection:** Bring people, knowledge, resources and opportunities together.
+- **Operation:** Enable purposeful coordination, accountability and informed decisions.
+- **Building:** Turn ideas and knowledge into useful, reliable technology.
+- **Expansion:** Support learning, responsible growth and shared human advancement.
 
-A working, pre-launch development prototype exists. A frozen December 10, 2026 candidate has documented developer-run automated and browser checks. Public-facing research and demonstrations are distinct from the private implementation. TIOS is not being represented as a production-ready service or an independently validated system.
+This repository is a curated research and technology portfolio, not the implementation or distribution repository for our products. Research results distinguish developer-recorded observations from independent evaluation and from real-world outcomes. Proposed activities, products and research are not represented as fully implemented or commercially available. The original TIOS research material remains available at its existing paths.
 
-| Explore | Description |
-|---|---|
-| [Research and evidence portfolio](evidence/RESEARCH-PORTFOLIO.md) | Selected research milestones, observations and open questions |
-| [Development evidence](evidence/2026-12-10.md) | Measured engineering observations, boundaries and limitations |
-| [Proposed research](research/PROPOSAL.md) | The two pathways and the intended evaluation |
-| [Decision and learning worksheet](resources/DECISION-AND-LEARNING.md) | An independently usable educational exercise, not a TIOS software demonstration |
-| [Publication and rights](PUBLICATION.md) | Boundaries for public work, licensing and participant information |
-
-The proposed research asks whether governed, regenerative intelligence can improve human understanding and organizational effectiveness while keeping people in control. Claims of real-world improvement require participant and comparative evidence that has not yet been collected.
-
-This repository is a public-research presentation, not the commercial source repository.
+For research or collaboration inquiries, contact [Donnie Esters through the GitHub profile](https://github.com/donnierayesters-ai). No affiliation, funding award, partnership or endorsement is implied by the presence of a proposal or research resource.
