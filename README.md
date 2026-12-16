@@ -22,6 +22,7 @@ A working, pre-launch development prototype exists. A frozen December 10, 2026 c
 
 | Explore | Description |
 |---|---|
+| [Research and evidence portfolio](evidence/RESEARCH-PORTFOLIO.md) | Selected research milestones, observations and open questions |
 | [Development evidence](evidence/2026-12-10.md) | Measured engineering observations, boundaries and limitations |
 | [Proposed research](research/PROPOSAL.md) | The two pathways and the intended evaluation |
 | [Decision and learning worksheet](resources/DECISION-AND-LEARNING.md) | An independently usable educational exercise, not a TIOS software demonstration |
